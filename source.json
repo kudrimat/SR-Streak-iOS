@@ -20,11 +20,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "1.0.1",
           "date": "2026-12-14",
-          "localizedDescription": "SR Streak 1.0.0",
-          "downloadURL": "https://github.com/kudrimat/SR-Streak-iOS/releases/download/ios-v1.0.0/SRStreak-unsigned.ipa",
-          "size": 2234860,
+          "localizedDescription": "SR Streak 1.0.1",
+          "downloadURL": "https://github.com/kudrimat/SR-Streak-iOS/releases/download/ios-v1.0.1/SRStreak-unsigned.ipa",
+          "size": 2235142,
           "minOSVersion": "26.0"
         }
       ],
