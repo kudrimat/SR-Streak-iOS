@@ -3,7 +3,6 @@
   "subtitle": "Review heatmap widget for Obsidian",
   "description": "Streaks, heatmaps and review statistics for the Spaced Repetition plugin, with a home screen widget for iPhone.",
   "iconURL": "https://raw.githubusercontent.com/kudrimat/SR-Streak-iOS/main/icon.png",
-  "headerURL": "",
   "website": "https://github.com/kudrimat/SR-Streak",
   "tintColor": "#8A5CF5",
   "featuredApps": [
