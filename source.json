@@ -1,0 +1,39 @@
+{
+  "name": "SR Streak",
+  "subtitle": "Review heatmap widget for Obsidian",
+  "description": "Streaks, heatmaps and review statistics for the Spaced Repetition plugin, with a home screen widget for iPhone.",
+  "iconURL": "https://raw.githubusercontent.com/kudrimat/SR-Streak-iOS/main/icon.png",
+  "headerURL": "",
+  "website": "https://github.com/kudrimat/SR-Streak",
+  "tintColor": "#8A5CF5",
+  "featuredApps": [
+    "dev.srstreak.app"
+  ],
+  "apps": [
+    {
+      "name": "SR Streak",
+      "bundleIdentifier": "dev.srstreak.app",
+      "developerName": "helios",
+      "subtitle": "Review heatmap widget for Obsidian",
+      "localizedDescription": "Reads the SR Streak ledger and shows your review heatmap, streak and today's stats as a home screen widget.",
+      "iconURL": "https://raw.githubusercontent.com/kudrimat/SR-Streak-iOS/main/icon.png",
+      "tintColor": "#8A5CF5",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14",
+          "localizedDescription": "SR Streak 1.0.0",
+          "downloadURL": "https://github.com/kudrimat/SR-Streak-iOS/releases/download/ios-v1.0.0/SRStreak-unsigned.ipa",
+          "size": 2234860,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
